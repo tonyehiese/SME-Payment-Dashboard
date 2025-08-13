@@ -94,7 +94,6 @@
 )
 
 ;; Public Functions
-
 ;; Register a new SME
 (define-public (register-sme (name (string-utf8 100)))
   (let ((sme-id (get-next-sme-id)))
