@@ -227,7 +227,6 @@
     )
   )
 )
-
 ;; Get payment details
 (define-read-only (get-payment (payment-id uint))
   (map-get? payments { payment-id: payment-id })
