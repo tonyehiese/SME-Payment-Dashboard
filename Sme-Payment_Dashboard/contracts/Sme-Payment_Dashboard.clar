@@ -148,7 +148,6 @@
     (ok true)
   )
 )
-
 ;; Create a payment
 (define-public (create-payment (from-sme uint) (to-sme uint) (amount uint) (description (string-utf8 200)))
   (let (
