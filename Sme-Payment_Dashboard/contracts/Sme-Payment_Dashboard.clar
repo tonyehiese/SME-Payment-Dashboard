@@ -117,7 +117,6 @@
 (define-read-only (get-sme-profile (sme-id uint))
   (map-get? sme-profiles { sme-id: sme-id })
 )
-
 ;; Update SME profile (only by owner)
 (define-public (update-sme-profile (sme-id uint) (name (string-utf8 100)))
   (let ((sme-data (unwrap! (map-get? sme-profiles { sme-id: sme-id }) err-not-found)))
