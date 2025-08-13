@@ -231,7 +231,6 @@
 (define-read-only (get-payment (payment-id uint))
   (map-get? payments { payment-id: payment-id })
 )
-
 ;; Create an invoice
 (define-public (create-invoice (sme-id uint) (amount uint) (description (string-utf8 200)) (due-date uint))
   (let (
