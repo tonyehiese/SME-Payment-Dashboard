@@ -178,7 +178,6 @@
     (ok payment-id)
   )
 )
-
 ;; Process a payment
 (define-public (process-payment (payment-id uint))
   (let ((payment-data (unwrap! (map-get? payments { payment-id: payment-id }) err-not-found)))
